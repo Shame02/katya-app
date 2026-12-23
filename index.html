@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Катины траты</title>
+<meta name="claude:search" content="Личный дневник трат на русском для телефона: запись расходов, итоги за неделю, месяц и год, календарь запланированных платежей, долги, копилки и заметки. Нежно-розовый интерфейс с пионом, который роняет лепестки по мере расхода дневного лимита. Expense tracker, budget app.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Траты, планы и долги в одном месте">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffd3e0" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#4b1d34" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Траты">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="view"></main>
+<button id="fab" data-act="fab" aria-label="Добавить"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg></button>
+<nav id="tabs" aria-label="Разделы"></nav>
+<dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
+<div id="toast" role="status"></div>
+<script src="personal.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
