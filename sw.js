@@ -1,6 +1,6 @@
 // Работа без интернета: сначала свежая версия из сети, если сети нет — сохранённая.
 const C = 'katya-1';
-const FILES = ['./', 'app.css', 'personal.js', 'logic.js', 'app.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'fonts/unbounded-cyrillic.woff2', 'fonts/unbounded-latin.woff2', 'fonts/onest-cyrillic.woff2', 'fonts/onest-latin.woff2'];
+const FILES = ['./', 'app.css', 'personal.js', 'logic.js', 'app.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'unbounded-cyrillic.woff2', 'unbounded-latin.woff2', 'onest-cyrillic.woff2', 'onest-latin.woff2'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('katya-') && k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
